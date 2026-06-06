@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Newsletter signup form for Voltdrive Corporation Ltd.">
+  <title>Newsletter Signup | Voltdrive Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner-page">
+<header class="site-header">
+  <a class="brand" href="index.html">Voltdrive</a>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="web-development.html">Web Development</a></li>
+      <li><a href="communication.html">Communication</a></li>
+      <li><a href="problem-solving.html">Problem Solving</a></li>
+      <li><a href="networking.html">Networking</a></li>
+      <li><a href="javascriptpage.html">Newsletter</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="page-title"><h1>Voltdrive Newsletter Signup</h1><p>Complete the form to receive updates about electric vehicles and smart charging services.</p></section>
+  <div class="container form-wrapper">
+    <form class="signup-form" action="process.html" method="post" onsubmit="return validateSignupForm()">
+      <p class="required-note">Required data: First Name, Last Name and Email Address. First and last names are checked by JavaScript before the form is submitted.</p>
+      <fieldset>
+        <legend>Personal Details</legend>
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName" name="firstName" maxlength="60">
+        <label for="lastName">Last Name</label>
+        <input type="text" id="lastName" name="lastName" maxlength="60">
+        <label for="emailAddress">Email Address</label>
+        <input type="email" id="emailAddress" name="emailAddress" maxlength="60" required>
+      </fieldset>
+      <fieldset>
+        <legend>Age Range</legend>
+        <div class="option-row"><input type="radio" id="age15" name="ageRange" value="15-25"><label for="age15">15-25</label></div>
+        <div class="option-row"><input type="radio" id="age26" name="ageRange" value="26-35"><label for="age26">26-35</label></div>
+        <div class="option-row"><input type="radio" id="age36" name="ageRange" value="36-45"><label for="age36">36-45</label></div>
+        <div class="option-row"><input type="radio" id="age46" name="ageRange" value="46-55"><label for="age46">46-55</label></div>
+        <div class="option-row"><input type="radio" id="age55" name="ageRange" value="55+"><label for="age55">55+</label></div>
+      </fieldset>
+      <fieldset>
+        <legend>Voltdrive Services of Interest</legend>
+        <div class="option-row"><input type="checkbox" id="serviceVehicles" name="services" value="Electric Vehicles"><label for="serviceVehicles">Electric Vehicles</label></div>
+        <div class="option-row"><input type="checkbox" id="serviceCharging" name="services" value="Smart Charging"><label for="serviceCharging">Smart Charging</label></div>
+        <div class="option-row"><input type="checkbox" id="serviceBattery" name="services" value="Battery Technology"><label for="serviceBattery">Battery Technology</label></div>
+        <div class="option-row"><input type="checkbox" id="serviceFleet" name="services" value="Fleet Support"><label for="serviceFleet">Fleet Support</label></div>
+        <div class="option-row"><input type="checkbox" id="serviceUpdates" name="services" value="Company Updates"><label for="serviceUpdates">Company Updates</label></div>
+      </fieldset>
+      <fieldset>
+        <legend>Additional Comments</legend>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" cols="60" rows="3"></textarea>
+      </fieldset>
+      <div class="form-buttons">
+        <input class="button" type="submit" value="Submit">
+        <input class="button reset-button" type="reset" value="Reset">
+      </div>
+    </form>
+  </div>
+</main>
+<script src="js/script.js"></script>
+<script>showWelcomeMessage();</script>
+<footer class="site-footer">
+  <p>&copy; 2026 Sandesh Neupane | Voltdrive A4 Work Portfolio</p>
+  <p>Academic portfolio website prepared for Assessment 4 professional dialogue.</p>
+</footer>
+</body>
+</html>
